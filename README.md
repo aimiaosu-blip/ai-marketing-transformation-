@@ -1,5 +1,7 @@
 # AI Marketing Transformation & Governance
 
+**Short answer: on assumed inputs, yes — 24.4%. On measured data, unknown.**
+
 **Can faster drafting still save work after someone checks the claims?**
 
 This independent research prototype follows a small marketing team at **Northline Demo**, a fictional building-products brand. It connects a product brief to editable copy, brand checks and a human decision. A separate synthetic experiment compares drafting, review and rework effort.
@@ -50,6 +52,10 @@ The 24 invented observations yield 10 approved items in each condition. Assumed 
 
 The useful contribution is a way to examine the trade-off. A real pilot would additionally measure rejected work, training and administration costs, independent quality ratings and uncertainty. See the [research report](reports/RESEARCH_REPORT.md) for the proposed study.
 
+## Why this matters for performance-driven generation
+
+This prototype governs *claims*; the proposed performance-focused thesis would govern *creative*. The same structure applies: some constraints are checkable (wording, brand rules, a playbook checklist), and the one that matters — does it move CPA — is not checkable, only testable. This prototype exists to work out the first layer honestly, so the second layer can be designed against something that already works.
+
 ## Where to look
 
 - [Guided demo](docs/DEMO.md): the approval scenario and a known checker failure.
@@ -60,7 +66,7 @@ The useful contribution is a way to examine the trade-off. A real pilot would ad
 - `tests/`: domain, governance and Streamlit regression tests.
 - [Validation notes](reports/TEST_RESULTS.md): recorded checks and limits.
 
-Run `ruff check .` and `ruff format --check .` before submitting changes. GitHub Actions runs these checks, tests and the demo; a workflow definition alone is not evidence of a successful run.
+Run `ruff check .` and `ruff format --check .` before submitting changes. GitHub Actions runs these checks, tests and the demo; a workflow definition alone is not evidence of a successful run. The [recorded local execution](reports/TEST_RESULTS.md#recorded-local-execution--2026-11-08) includes the complete command output, source revision and exit codes.
 
 ## Optional local generation
 
